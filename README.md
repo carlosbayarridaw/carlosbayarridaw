@@ -15,6 +15,7 @@
 </p>
 
 <br>
+<br>
 
 <a name="sobre-mi"></a>
 <img src="imagenes/titulo-sobre-mi-oscuro.png#gh-dark-mode-only" alt="Sobre mí" height="62"><img src="imagenes/titulo-sobre-mi.png#gh-light-mode-only" alt="Sobre mí" height="62">
@@ -28,23 +29,21 @@ Volví a estudiar con 30 años, después de más de una década trabajando, y he
 <br>
 
 <h2>Backend y datos</h2>
-<img src="https://skillicons.dev/icons?i=python,php,fastapi,mysql,sqlite&theme=dark" alt="Python, PHP, FastAPI, MySQL y SQLite" height="56"><br>
-Además: Reflex, Streamlit, Pandas y SQL Server
+<img src="https://skillicons.dev/icons?i=python,php,fastapi,mysql,sqlite&theme=dark" alt="Python, PHP, FastAPI, MySQL y SQLite" height="48" align="middle">&nbsp;&nbsp;Además: Reflex, Streamlit, Pandas y SQL Server
 
 <h2>Frontend y CMS</h2>
-<img src="https://skillicons.dev/icons?i=html,css,js,wordpress&theme=dark" alt="HTML, CSS, JavaScript y WordPress" height="56"><br>
-Además: WooCommerce, plugins y formularios a medida
+<img src="https://skillicons.dev/icons?i=html,css,js,wordpress&theme=dark" alt="HTML, CSS, JavaScript y WordPress" height="48" align="middle">&nbsp;&nbsp;Además: WooCommerce, plugins y formularios a medida
 
 <h2>Sistemas y flujo de trabajo</h2>
-<img src="https://skillicons.dev/icons?i=linux,windows,git,github,vercel&theme=dark" alt="Linux, Windows, Git, GitHub y Vercel" height="56"><br>
-Además: Windows Server, redes TCP/IP y ManageEngine MDM
+<img src="https://skillicons.dev/icons?i=linux,windows,git,github,vercel&theme=dark" alt="Linux, Windows, Git, GitHub y Vercel" height="48" align="middle">&nbsp;&nbsp;Además: Windows Server, redes TCP/IP y ManageEngine MDM
 
+<br>
 <br>
 
 <a name="experiencia"></a>
 <img src="imagenes/titulo-experiencia-oscuro.png#gh-dark-mode-only" alt="Experiencia" height="62"><img src="imagenes/titulo-experiencia.png#gh-light-mode-only" alt="Experiencia" height="62">
 
-<picture><source media="(max-width: 767px)" srcset="imagenes/experiencia-movil-oscuro.png"><img src="imagenes/experiencia-oscuro.png#gh-dark-mode-only" alt="Experiencia: desarrollador de aplicaciones en TUDEFRIGO (prácticas, mayo a junio de 2026, El Ejido) con Python, Reflex, Streamlit, Pandas y SQL Server; desarrollador web en Resoluzion360 (prácticas, marzo a mayo de 2025, en remoto) con WordPress, WooCommerce, HTML, CSS y JavaScript; cofundador de Helados Melmar (desde junio de 2023, La Rábita)." width="100%"></picture><picture><source media="(max-width: 767px)" srcset="imagenes/experiencia-movil.png"><img src="imagenes/experiencia.png#gh-light-mode-only" alt="Experiencia: desarrollador de aplicaciones en TUDEFRIGO (prácticas, mayo a junio de 2026, El Ejido) con Python, Reflex, Streamlit, Pandas y SQL Server; desarrollador web en Resoluzion360 (prácticas, marzo a mayo de 2025, en remoto) con WordPress, WooCommerce, HTML, CSS y JavaScript; cofundador de Helados Melmar (desde junio de 2023, La Rábita)." width="100%"></picture>
+<p align="center"><img src="imagenes/experiencia-movil-oscuro.png#gh-dark-mode-only" alt="Experiencia: desarrollador de aplicaciones en TUDEFRIGO (prácticas, mayo a junio de 2026, El Ejido) con Python, Reflex, Streamlit, Pandas y SQL Server; desarrollador web en Resoluzion360 (prácticas, marzo a mayo de 2025, en remoto) con WordPress, WooCommerce, HTML, CSS y JavaScript; cofundador de Helados Melmar (desde junio de 2023, La Rábita)." width="700"><img src="imagenes/experiencia-movil.png#gh-light-mode-only" alt="Experiencia: desarrollador de aplicaciones en TUDEFRIGO (prácticas, mayo a junio de 2026, El Ejido) con Python, Reflex, Streamlit, Pandas y SQL Server; desarrollador web en Resoluzion360 (prácticas, marzo a mayo de 2025, en remoto) con WordPress, WooCommerce, HTML, CSS y JavaScript; cofundador de Helados Melmar (desde junio de 2023, La Rábita)." width="700"></p>
 
 <br>
 <br>
@@ -52,7 +51,7 @@ Además: Windows Server, redes TCP/IP y ManageEngine MDM
 <a name="proyecto"></a>
 <img src="imagenes/titulo-proyecto-oscuro.png#gh-dark-mode-only" alt="Proyecto destacado" height="54"><img src="imagenes/titulo-proyecto.png#gh-light-mode-only" alt="Proyecto destacado" height="54">
 
-<picture><source media="(max-width: 767px)" srcset="imagenes/proyecto-movil-oscuro.png"><img src="imagenes/proyecto-oscuro.png#gh-dark-mode-only" alt="Helados Melmar: web de mi heladería, con calendario de eventos con filtros, carta con novedades y alérgenos, estado abierto o cerrado en tiempo real y diseño adaptado a móvil. Hecha con Python y Reflex y publicada en Vercel." width="100%"></picture><picture><source media="(max-width: 767px)" srcset="imagenes/proyecto-movil.png"><img src="imagenes/proyecto.png#gh-light-mode-only" alt="Helados Melmar: web de mi heladería, con calendario de eventos con filtros, carta con novedades y alérgenos, estado abierto o cerrado en tiempo real y diseño adaptado a móvil. Hecha con Python y Reflex y publicada en Vercel." width="100%"></picture>
+<p align="center"><img src="imagenes/proyecto-movil-oscuro.png#gh-dark-mode-only" alt="Helados Melmar: web de mi heladería, con calendario de eventos con filtros, carta con novedades y alérgenos, estado abierto o cerrado en tiempo real y diseño adaptado a móvil. Hecha con Python y Reflex y publicada en Vercel." width="700"><img src="imagenes/proyecto-movil.png#gh-light-mode-only" alt="Helados Melmar: web de mi heladería, con calendario de eventos con filtros, carta con novedades y alérgenos, estado abierto o cerrado en tiempo real y diseño adaptado a móvil. Hecha con Python y Reflex y publicada en Vercel." width="700"></p>
 
 <p align="center">
   <a href="https://heladosmelmar.vercel.app/"><img src="https://img.shields.io/badge/Visitar%20la%20web-3D5A3C?style=for-the-badge&logo=vercel&logoColor=F1ECDC" alt="Visitar la web" height="36"></a>
@@ -64,7 +63,7 @@ Además: Windows Server, redes TCP/IP y ManageEngine MDM
 <a name="formacion"></a>
 <img src="imagenes/titulo-formacion-oscuro.png#gh-dark-mode-only" alt="Formación" height="62"><img src="imagenes/titulo-formacion.png#gh-light-mode-only" alt="Formación" height="62">
 
-<picture><source media="(max-width: 767px)" srcset="imagenes/formacion-movil-oscuro.png"><img src="imagenes/formacion-oscuro.png#gh-dark-mode-only" alt="Formación: Sistemas Microinformáticos y Redes en el IES Gaviota (2023 a 2025), 10 y Matrícula de Honor; Desarrollo de Aplicaciones Web en el IES Abdera (desde 2025), 10 en primer curso" width="100%"></picture><picture><source media="(max-width: 767px)" srcset="imagenes/formacion-movil.png"><img src="imagenes/formacion.png#gh-light-mode-only" alt="Formación: Sistemas Microinformáticos y Redes en el IES Gaviota (2023 a 2025), 10 y Matrícula de Honor; Desarrollo de Aplicaciones Web en el IES Abdera (desde 2025), 10 en primer curso" width="100%"></picture>
+<p align="center"><img src="imagenes/formacion-movil-oscuro.png#gh-dark-mode-only" alt="Formación: Sistemas Microinformáticos y Redes en el IES Gaviota (2023 a 2025), 10 y Matrícula de Honor; Desarrollo de Aplicaciones Web en el IES Abdera (desde 2025), 10 en primer curso" width="700"><img src="imagenes/formacion-movil.png#gh-light-mode-only" alt="Formación: Sistemas Microinformáticos y Redes en el IES Gaviota (2023 a 2025), 10 y Matrícula de Honor; Desarrollo de Aplicaciones Web en el IES Abdera (desde 2025), 10 en primer curso" width="700"></p>
 
 <br>
 <br>
