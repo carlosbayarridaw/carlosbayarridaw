@@ -58,7 +58,7 @@ Volví a estudiar con 30 años, después de más de una década trabajando, y he
 <a name="proyecto"></a>
 <img src="imagenes/titulo-proyecto-oscuro.png#gh-dark-mode-only" alt="Proyecto destacado" height="54"><img src="imagenes/titulo-proyecto.png#gh-light-mode-only" alt="Proyecto destacado" height="54">
 
-<a href="https://heladosmelmar.vercel.app/"><img src="imagenes/proyecto-oscuro.png#gh-dark-mode-only" alt="Helados Melmar: web de mi heladería, con calendario de eventos con filtros, carta con novedades y alérgenos, estado abierto o cerrado en tiempo real y diseño adaptado a móvil. Hecha con Python y Reflex y publicada en Vercel." width="100%"><img src="imagenes/proyecto.png#gh-light-mode-only" alt="Helados Melmar: web de mi heladería, con calendario de eventos con filtros, carta con novedades y alérgenos, estado abierto o cerrado en tiempo real y diseño adaptado a móvil. Hecha con Python y Reflex y publicada en Vercel." width="100%"></a>
+<img src="imagenes/proyecto-oscuro.png#gh-dark-mode-only" alt="Helados Melmar: web de mi heladería, con calendario de eventos con filtros, carta con novedades y alérgenos, estado abierto o cerrado en tiempo real y diseño adaptado a móvil. Hecha con Python y Reflex y publicada en Vercel." width="100%"><img src="imagenes/proyecto.png#gh-light-mode-only" alt="Helados Melmar: web de mi heladería, con calendario de eventos con filtros, carta con novedades y alérgenos, estado abierto o cerrado en tiempo real y diseño adaptado a móvil. Hecha con Python y Reflex y publicada en Vercel." width="100%">
 
 <p align="center">
   <a href="https://heladosmelmar.vercel.app/"><img src="https://img.shields.io/badge/Visitar%20la%20web-3D5A3C?style=for-the-badge&logo=vercel&logoColor=F1ECDC" alt="Visitar la web" height="36"></a>
