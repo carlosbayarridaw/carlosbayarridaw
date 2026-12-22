@@ -43,7 +43,7 @@ Volví a estudiar con 30 años, después de más de una década trabajando, y he
 <a name="experiencia"></a>
 <img src="imagenes/titulo-experiencia-oscuro.png#gh-dark-mode-only" alt="Experiencia" height="62"><img src="imagenes/titulo-experiencia.png#gh-light-mode-only" alt="Experiencia" height="62">
 
-<p align="center"><img src="imagenes/experiencia-movil-oscuro.png#gh-dark-mode-only" alt="Experiencia: desarrollador de aplicaciones en TUDEFRIGO (prácticas, mayo a junio de 2026, El Ejido) con Python, Reflex, Streamlit, Pandas y SQL Server; desarrollador web en Resoluzion360 (prácticas, marzo a mayo de 2025, en remoto) con WordPress, WooCommerce, HTML, CSS y JavaScript; cofundador de Helados Melmar (desde junio de 2023, La Rábita)." width="540"><img src="imagenes/experiencia-movil.png#gh-light-mode-only" alt="Experiencia: desarrollador de aplicaciones en TUDEFRIGO (prácticas, mayo a junio de 2026, El Ejido) con Python, Reflex, Streamlit, Pandas y SQL Server; desarrollador web en Resoluzion360 (prácticas, marzo a mayo de 2025, en remoto) con WordPress, WooCommerce, HTML, CSS y JavaScript; cofundador de Helados Melmar (desde junio de 2023, La Rábita)." width="540"></p>
+<p><img src="imagenes/experiencia-movil-oscuro.png#gh-dark-mode-only" alt="Experiencia: desarrollador de aplicaciones en TUDEFRIGO (prácticas, mayo a junio de 2026, El Ejido) con Python, Reflex, Streamlit, Pandas y SQL Server; desarrollador web en Resoluzion360 (prácticas, marzo a mayo de 2025, en remoto) con WordPress, WooCommerce, HTML, CSS y JavaScript; cofundador de Helados Melmar (desde junio de 2023, La Rábita)." width="540"><img src="imagenes/experiencia-movil.png#gh-light-mode-only" alt="Experiencia: desarrollador de aplicaciones en TUDEFRIGO (prácticas, mayo a junio de 2026, El Ejido) con Python, Reflex, Streamlit, Pandas y SQL Server; desarrollador web en Resoluzion360 (prácticas, marzo a mayo de 2025, en remoto) con WordPress, WooCommerce, HTML, CSS y JavaScript; cofundador de Helados Melmar (desde junio de 2023, La Rábita)." width="540"></p>
 
 <br>
 <br>
@@ -63,7 +63,7 @@ Volví a estudiar con 30 años, después de más de una década trabajando, y he
 <a name="formacion"></a>
 <img src="imagenes/titulo-formacion-oscuro.png#gh-dark-mode-only" alt="Formación" height="62"><img src="imagenes/titulo-formacion.png#gh-light-mode-only" alt="Formación" height="62">
 
-<p align="center"><img src="imagenes/formacion-movil-oscuro.png#gh-dark-mode-only" alt="Formación: Sistemas Microinformáticos y Redes en el IES Gaviota (2023 a 2025), 10 y Matrícula de Honor; Desarrollo de Aplicaciones Web en el IES Abdera (desde 2025), 10 en primer curso" width="540"><img src="imagenes/formacion-movil.png#gh-light-mode-only" alt="Formación: Sistemas Microinformáticos y Redes en el IES Gaviota (2023 a 2025), 10 y Matrícula de Honor; Desarrollo de Aplicaciones Web en el IES Abdera (desde 2025), 10 en primer curso" width="540"></p>
+<p><img src="imagenes/formacion-movil-oscuro.png#gh-dark-mode-only" alt="Formación: Sistemas Microinformáticos y Redes en el IES Gaviota (2023 a 2025), 10 y Matrícula de Honor; Desarrollo de Aplicaciones Web en el IES Abdera (desde 2025), 10 en primer curso" width="540"><img src="imagenes/formacion-movil.png#gh-light-mode-only" alt="Formación: Sistemas Microinformáticos y Redes en el IES Gaviota (2023 a 2025), 10 y Matrícula de Honor; Desarrollo de Aplicaciones Web en el IES Abdera (desde 2025), 10 en primer curso" width="540"></p>
 
 <br>
 <br>
