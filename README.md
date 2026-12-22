@@ -1,7 +1,7 @@
 <picture><source media="(max-width: 767px)" srcset="imagenes/banner-inicio-movil.png"><img src="imagenes/banner-desarrollador.png" alt="Carlos Bayarri, desarrollador: Python, PHP, Reflex, FastAPI, SQL y WordPress, con base en sistemas, redes y soporte técnico" width="100%"></picture>
 
 <p align="center">
-  <img src="imagenes/texto-animado.png" alt="Hola, soy Carlos Bayarri. Desarrollador web junior. Python, PHP y SQL. De sistemas y redes al desarrollo web." width="640">
+  <img src="imagenes/saludo-oscuro.png#gh-dark-mode-only" alt="Hola, soy Carlos Bayarri. Desarrollador web junior. Python, PHP y SQL. De sistemas y redes al desarrollo web." width="640"><img src="imagenes/saludo-claro.png#gh-light-mode-only" alt="Hola, soy Carlos Bayarri. Desarrollador web junior. Python, PHP y SQL. De sistemas y redes al desarrollo web." width="640">
   <br>
   <img src="imagenes/avatar-animado.png" alt="Avatar ilustrado de Carlos mirando el texto" width="150">
 </p>
