@@ -27,23 +27,17 @@ Volví a estudiar con 30 años, después de más de una década trabajando, y he
 
 <br>
 
-<p>
-  <h4>Backend y datos</h4>
-  <img src="https://skillicons.dev/icons?i=python,php,fastapi,mysql,sqlite&theme=dark" alt="Python, PHP, FastAPI, MySQL y SQLite" height="52"><br>
-  <sub>Además: Reflex, Streamlit, Pandas y SQL Server</sub>
-</p>
+<h2>Backend y datos</h2>
+<img src="https://skillicons.dev/icons?i=python,php,fastapi,mysql,sqlite&theme=dark" alt="Python, PHP, FastAPI, MySQL y SQLite" height="56"><br>
+Además: Reflex, Streamlit, Pandas y SQL Server
 
-<p>
-  <h4>Frontend y CMS</h4>
-  <img src="https://skillicons.dev/icons?i=html,css,js,wordpress&theme=dark" alt="HTML, CSS, JavaScript y WordPress" height="52"><br>
-  <sub>Además: WooCommerce, plugins y formularios a medida</sub>
-</p>
+<h2>Frontend y CMS</h2>
+<img src="https://skillicons.dev/icons?i=html,css,js,wordpress&theme=dark" alt="HTML, CSS, JavaScript y WordPress" height="56"><br>
+Además: WooCommerce, plugins y formularios a medida
 
-<p>
-  <h4>Sistemas y flujo de trabajo</h4>
-  <img src="https://skillicons.dev/icons?i=linux,windows,git,github,vercel&theme=dark" alt="Linux, Windows, Git, GitHub y Vercel" height="52"><br>
-  <sub>Además: Windows Server, redes TCP/IP y ManageEngine MDM</sub>
-</p>
+<h2>Sistemas y flujo de trabajo</h2>
+<img src="https://skillicons.dev/icons?i=linux,windows,git,github,vercel&theme=dark" alt="Linux, Windows, Git, GitHub y Vercel" height="56"><br>
+Además: Windows Server, redes TCP/IP y ManageEngine MDM
 
 <br>
 
