@@ -1,157 +1,122 @@
-![banner](banner.png)
-# Carlos Bayarri Hernández
-> *Desarrollador en formación | Python | Reflex | FastAPI | SQL | WordPress*
+<img src="imagenes/banner-desarrollador.png" alt="Carlos Bayarri, desarrollador: Python, PHP, Reflex, FastAPI, SQL y WordPress, con base en sistemas, redes y soporte técnico" width="100%">
 
-![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white) ![DAW](https://img.shields.io/badge/DAW-555555?style=for-the-badge) ![En curso](https://img.shields.io/badge/EN%20CURSO-0078D4?style=for-the-badge) ![SMR](https://img.shields.io/badge/SMR-555555?style=for-the-badge) ![Matrícula de Honor](https://img.shields.io/badge/MATR%C3%8DCULA%20DE%20HONOR-239A3B?style=for-the-badge)
----
-## Sobre mí
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Caveat&weight=700&size=40&duration=3200&pause=900&color=C9DCB0&center=true&vCenter=true&width=640&height=70&lines=Hola%2C+soy+Carlos+Bayarri;Desarrollador+web+junior;Python%2C+PHP+y+SQL;De+sistemas+y+redes+al+desarrollo+web">
+    <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=700&size=40&duration=3200&pause=900&color=1F2433&center=true&vCenter=true&width=640&height=70&lines=Hola%2C+soy+Carlos+Bayarri;Desarrollador+web+junior;Python%2C+PHP+y+SQL;De+sistemas+y+redes+al+desarrollo+web" alt="Hola, soy Carlos Bayarri. Desarrollador web junior. Python, PHP y SQL. De sistemas y redes al desarrollo web.">
+  </picture>
+  <br>
+  <img src="imagenes/avatar-animado.png" alt="Avatar ilustrado de Carlos mirando el texto" width="150">
+</p>
 
-Con 30 años decidí dar un giro a mi vida: después de trabajar desde los 18, volví a estudiar y seguí mi pasión por la **tecnología**
+<p align="center">
+  <a href="#sobre-mi"><img src="https://img.shields.io/badge/Sobre%20m%C3%AD-3D5A3C?style=for-the-badge" alt="Sobre mí"></a>
+  <a href="#experiencia"><img src="https://img.shields.io/badge/Experiencia-3D5A3C?style=for-the-badge" alt="Experiencia"></a>
+  <a href="#proyecto"><img src="https://img.shields.io/badge/Proyecto-3D5A3C?style=for-the-badge" alt="Proyecto"></a>
+  <a href="#formacion"><img src="https://img.shields.io/badge/Formaci%C3%B3n-3D5A3C?style=for-the-badge" alt="Formación"></a>
+  <a href="#contacto"><img src="https://img.shields.io/badge/Contacto-E3CF9C?style=for-the-badge" alt="Contacto"></a>
+</p>
 
-He terminado el Ciclo de Sistemas Microinformáticos y Redes con Matrícula de Honor y un 10, y actualmente curso **Desarrollo de
-Aplicaciones Web**
+<br>
 
-Este camino me ha demostrado que la edad no es un límite, sino una oportunidad para ser valiente y reinventarse
+<a name="sobre-mi"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="imagenes/titulo-sobre-mi-oscuro.png">
+  <img src="imagenes/titulo-sobre-mi.png" alt="Sobre mí" height="62">
+</picture>
 
-~~Mi camino profesional estaba centrado solo en sistemas y soporte técnico.~~
+> Desarrollador web junior que viene de sistemas: entiendo lo que pasa por debajo del código, desde el servidor hasta el equipo del usuario.
 
-Actualmente quiero seguir creciendo como desarrollador
+Desarrollo aplicaciones web con **Python**, **PHP** y bases de datos **SQL**, y también trabajo con **WordPress y WooCommerce**. He hecho aplicaciones internas que una empresa usa a diario y he diseñado, desarrollado y publicado la web de mi propio negocio.
 
----
-## Experiencia
+Volví a estudiar con 30 años, después de más de una década trabajando, y he sacado un 10 en cada curso. Busco incorporarme a un equipo donde aportar desde el primer día y seguir aprendiendo.
 
-### TUDEFRIGO S.L
+<br>
 
-**Desarrollador - Contrato de prácticas**
+<p>
+  <h4>Backend y datos</h4>
+  <img src="https://skillicons.dev/icons?i=python,php,fastapi,mysql,sqlite&theme=dark" alt="Python, PHP, FastAPI, MySQL y SQLite" height="52"><br>
+  <sub>Además: Reflex, Streamlit, Pandas y SQL Server</sub>
+</p>
 
-*mayo 2026 - junio 2026 | El Ejido, Andalucía | Presencial*
+<p>
+  <h4>Frontend y CMS</h4>
+  <img src="https://skillicons.dev/icons?i=html,css,js,wordpress&theme=dark" alt="HTML, CSS, JavaScript y WordPress" height="52"><br>
+  <sub>Además: WooCommerce, plugins y formularios a medida</sub>
+</p>
 
-Participé en el desarrollo de aplicaciones internas trabajando en proyectos reales con impacto directo en la empresa.
+<p>
+  <h4>Sistemas y flujo de trabajo</h4>
+  <img src="https://skillicons.dev/icons?i=linux,windows,git,github,vercel&theme=dark" alt="Linux, Windows, Git, GitHub y Vercel" height="52"><br>
+  <sub>Además: Windows Server, redes TCP/IP y ManageEngine MDM</sub>
+</p>
 
-- Desarrollo de aplicaciones web internas con Python, Reflex, Streamlit y Pandas
-- Aplicación de gestión de contactos
-- Agenda web para conductor
-- Herramienta para generar firmas corporativas
-- Consulta y análisis de bases de datos SQL Server
-- Administración de dispositivos móviles con ManageEngine MDM
-- Control de versiones con GitHub
-- Documentación técnica de procesos
-- Participación en reuniones y análisis de necesidades
+<br>
 
-### RESOLUZION360 S.L
+<a name="experiencia"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="imagenes/titulo-experiencia-oscuro.png">
+  <img src="imagenes/titulo-experiencia.png" alt="Experiencia" height="62">
+</picture>
 
-**Desarrollador web - Contrato de prácticas**
+<picture><source media="(prefers-color-scheme: dark)" srcset="imagenes/experiencia-oscuro.png"><img src="imagenes/experiencia.png" alt="Experiencia: desarrollador de aplicaciones en TUDEFRIGO (prácticas, mayo a junio de 2026, El Ejido) con Python, Reflex, Streamlit, Pandas y SQL Server; desarrollador web en Resoluzion360 (prácticas, marzo a mayo de 2025, en remoto) con WordPress, WooCommerce, HTML, CSS y JavaScript; cofundador de Helados Melmar (desde junio de 2023, La Rábita)." width="100%"></picture>
 
-*marzo 2025 - mayo 2025 | El Ejido, Andalucía | Remoto*
+<br>
+<br>
 
-Realicé la creación y personalización de páginas web utilizando WordPress y WooCommerce
+<a name="proyecto"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="imagenes/titulo-proyecto-oscuro.png">
+  <img src="imagenes/titulo-proyecto.png" alt="Proyecto destacado" height="54">
+</picture>
 
-+ Desarrollo de formularios personalizados
-+ Configuración de correos y plugins
-+ Gestión de productos en WooCommerce
-+ Implementación de medidas de seguridad
-+ Personalización mediante CSS, HTML y JavaScript
+<a href="https://heladosmelmar.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="imagenes/proyecto-oscuro.png"><img src="imagenes/proyecto.png" alt="Helados Melmar: web de mi heladería, con calendario de eventos con filtros, carta con novedades y alérgenos, estado abierto o cerrado en tiempo real y diseño adaptado a móvil. Hecha con Python y Reflex y publicada en Vercel." width="100%"></picture></a>
 
-### HELADOS MELMAR
+<p align="center">
+  <a href="https://heladosmelmar.vercel.app/"><img src="https://img.shields.io/badge/Visitar%20la%20web-3D5A3C?style=for-the-badge&logo=vercel&logoColor=F1ECDC" alt="Visitar la web" height="36"></a>
+</p>
 
-**Cofundador - Producto y Desarrollo Web**
+<br>
+<br>
 
-*junio 2023 - actualidad | La Rábita, Andalucía*
+<a name="formacion"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="imagenes/titulo-formacion-oscuro.png">
+  <img src="imagenes/titulo-formacion.png" alt="Formación" height="62">
+</picture>
 
-Cofundación y desarrollo de producto, elaboración, innovación, imagen de marca y desarrollo web
+<picture><source media="(prefers-color-scheme: dark)" srcset="imagenes/formacion-oscuro.png"><img src="imagenes/formacion.png" alt="Formación: Sistemas Microinformáticos y Redes en el IES Gaviota (2023 a 2025), 10 y Matrícula de Honor; Desarrollo de Aplicaciones Web en el IES Abdera (desde 2025), 10 en primer curso" width="100%"></picture>
 
----
+<br>
+<br>
+<br>
 
-## Educación
+<a name="contacto"></a>
 
-### Desarrollo de Aplicaciones Web - DAW
+<p align="center">
+  <img src="imagenes/mascota-telefono.png" alt="Carlos ilustrado hablando por teléfono" width="260">
+</p>
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<br>
 
-**IES Abdera | sept. 2025 - Actualidad**
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="imagenes/titulo-contacto-oscuro.png">
+    <img src="imagenes/titulo-contacto.png" alt="Hablemos" height="80">
+  </picture>
+</p>
 
-**Nota de primer curso: 10**
+<p align="center">¿Tienes un puesto o un proyecto en el que pueda encajar?<br>Escríbeme y te respondo.</p>
 
-1. Frontend con HTML5, CSS3 y JavaScript (`index.html`, `styles.css`)
-2. Backend con Python y bases de datos MySQL y SQLite
-3. Metodologías ágiles con Kanban
-4. Control de versiones con Git y GitHub (`git add`, `git commit`)
-5. APIs REST y consumo de servicios externos
+<br>
 
-### Sistemas Microinformáticos y Redes - SMR
+<p align="center">
+  <a href="https://es.linkedin.com/in/carlos-bayarri-hernandez"><img src="https://img.shields.io/badge/Escr%C3%ADbeme%20en%20LinkedIn-3D5A3C?style=for-the-badge&logo=linkedin&logoColor=F1ECDC" alt="Escríbeme en LinkedIn" height="36"></a>
+</p>
 
-![Windows](https://img.shields.io/badge/WINDOWS-0078D4?style=for-the-badge&logo=windows11&logoColor=white)
-![Linux](https://img.shields.io/badge/LINUX-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Redes](https://img.shields.io/badge/REDES-1565C0?style=for-the-badge)
-![Hardware](https://img.shields.io/badge/HARDWARE-555555?style=for-the-badge)
+<p align="center"><sub>La Rábita, Granada</sub></p>
 
-**IES Gaviota | 2023 - 2025**
+<br>
+<br>
 
-**Nota: 10 - Matrícula de Honor**
-
-1. Montaje y mantenimiento de equipos
-2. Configuración de redes LAN/WAN
-3. TCP/IP, DHCP y DNS
-4. Windows Server y Linux
-5. Virtualización
-6. Seguridad informática
-7. Resolución de incidencias y soporte técnico
-
-## Estado de la formación
-
-- [x] Primer curso de SMR finalizado
-- [x] Segundo curso de SMR finalizado
-- [x] Primer curso de DAW finalizado
-- [ ] Segundo curso de DAW en curso
-
----
-
-## Proyecto
-
-### Helados Melmar - Diseño y desarrollo web
-
-![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Reflex](https://img.shields.io/badge/REFLEX-111111?style=for-the-badge)
-![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Vercel](https://img.shields.io/badge/VERCEL-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
-Desarrollo web responsive con Python y Reflex, utilizando Git para el control de versiones y Vercel para el despliegue
-
-|Proyecto|Tecnologías|Estado|
-|:---    |:---:      |---:  |
-|Helados Melmar|Python - Reflex - Git - Vercel|Publicado|
-
-### Funcionalidades principales:
-- Sistema de eventos con calendario
-- Filtros por localidad y año
-- Eventos destacados y carteles
-- Productos y novedades
-- Horarios y ubicación
-- Reseñas e información de contacto
-
-[Helados Melmar](https://heladosmelmar.vercel.app/)
-
-## Código 
-```Python
-tecnologias = ["Python", "Git", "Reflex", "SQL"]
-for tecnologia in tecnologias:
-  print(tecnologia)
-```
-
----
-
-## Contacto
-
-- [GitHub](https://github.com/practicasdawcarlos)
-- [LinkedIn](https://es.linkedin.com/in/carlos-bayarri-hernandez)
-
----
-
-## Declaración del uso de IA
-
-He utilizado ChatGPT para consultar cómo hacer badges personalizados, colores, textos y logos con Shields.io
-
-También he utilizado la guía de Markdown de MoureDev
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C9DCB0,100:7BA36B&height=110&section=footer" alt="" width="100%">
