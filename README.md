@@ -94,4 +94,4 @@ Volví a estudiar con 30 años, después de más de una década trabajando, y he
 <br>
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C9DCB0,100:7BA36B&height=110&section=footer" alt="" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C9DCB0,100:7BA36B&height=180&section=footer" alt="" width="100%">
