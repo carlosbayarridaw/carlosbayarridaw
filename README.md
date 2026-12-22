@@ -1,10 +1,7 @@
 <img src="imagenes/banner-desarrollador.png" alt="Carlos Bayarri, desarrollador: Python, PHP, Reflex, FastAPI, SQL y WordPress, con base en sistemas, redes y soporte técnico" width="100%">
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Caveat&weight=700&size=40&duration=3200&pause=900&color=C9DCB0&center=true&vCenter=true&width=640&height=70&lines=Hola%2C+soy+Carlos+Bayarri;Desarrollador+web+junior;Python%2C+PHP+y+SQL;De+sistemas+y+redes+al+desarrollo+web">
-    <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=700&size=40&duration=3200&pause=900&color=1F2433&center=true&vCenter=true&width=640&height=70&lines=Hola%2C+soy+Carlos+Bayarri;Desarrollador+web+junior;Python%2C+PHP+y+SQL;De+sistemas+y+redes+al+desarrollo+web" alt="Hola, soy Carlos Bayarri. Desarrollador web junior. Python, PHP y SQL. De sistemas y redes al desarrollo web.">
-  </picture>
+  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=700&size=40&duration=3200&pause=900&color=C9DCB0&center=true&vCenter=true&width=640&height=70&lines=Hola%2C+soy+Carlos+Bayarri;Desarrollador+web+junior;Python%2C+PHP+y+SQL;De+sistemas+y+redes+al+desarrollo+web#gh-dark-mode-only" alt="Hola, soy Carlos Bayarri. Desarrollador web junior. Python, PHP y SQL. De sistemas y redes al desarrollo web."><img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=700&size=40&duration=3200&pause=900&color=1F2433&center=true&vCenter=true&width=640&height=70&lines=Hola%2C+soy+Carlos+Bayarri;Desarrollador+web+junior;Python%2C+PHP+y+SQL;De+sistemas+y+redes+al+desarrollo+web#gh-light-mode-only" alt="Hola, soy Carlos Bayarri. Desarrollador web junior. Python, PHP y SQL. De sistemas y redes al desarrollo web.">
   <br>
   <img src="imagenes/avatar-animado.png" alt="Avatar ilustrado de Carlos mirando el texto" width="150">
 </p>
@@ -20,10 +17,7 @@
 <br>
 
 <a name="sobre-mi"></a>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="imagenes/titulo-sobre-mi-oscuro.png">
-  <img src="imagenes/titulo-sobre-mi.png" alt="Sobre mí" height="62">
-</picture>
+<img src="imagenes/titulo-sobre-mi-oscuro.png#gh-dark-mode-only" alt="Sobre mí" height="62"><img src="imagenes/titulo-sobre-mi.png#gh-light-mode-only" alt="Sobre mí" height="62">
 
 > Desarrollador web junior que viene de sistemas: entiendo lo que pasa por debajo del código, desde el servidor hasta el equipo del usuario.
 
@@ -54,23 +48,17 @@ Volví a estudiar con 30 años, después de más de una década trabajando, y he
 <br>
 
 <a name="experiencia"></a>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="imagenes/titulo-experiencia-oscuro.png">
-  <img src="imagenes/titulo-experiencia.png" alt="Experiencia" height="62">
-</picture>
+<img src="imagenes/titulo-experiencia-oscuro.png#gh-dark-mode-only" alt="Experiencia" height="62"><img src="imagenes/titulo-experiencia.png#gh-light-mode-only" alt="Experiencia" height="62">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="imagenes/experiencia-oscuro.png"><img src="imagenes/experiencia.png" alt="Experiencia: desarrollador de aplicaciones en TUDEFRIGO (prácticas, mayo a junio de 2026, El Ejido) con Python, Reflex, Streamlit, Pandas y SQL Server; desarrollador web en Resoluzion360 (prácticas, marzo a mayo de 2025, en remoto) con WordPress, WooCommerce, HTML, CSS y JavaScript; cofundador de Helados Melmar (desde junio de 2023, La Rábita)." width="100%"></picture>
+<img src="imagenes/experiencia-oscuro.png#gh-dark-mode-only" alt="Experiencia: desarrollador de aplicaciones en TUDEFRIGO (prácticas, mayo a junio de 2026, El Ejido) con Python, Reflex, Streamlit, Pandas y SQL Server; desarrollador web en Resoluzion360 (prácticas, marzo a mayo de 2025, en remoto) con WordPress, WooCommerce, HTML, CSS y JavaScript; cofundador de Helados Melmar (desde junio de 2023, La Rábita)." width="100%"><img src="imagenes/experiencia.png#gh-light-mode-only" alt="Experiencia: desarrollador de aplicaciones en TUDEFRIGO (prácticas, mayo a junio de 2026, El Ejido) con Python, Reflex, Streamlit, Pandas y SQL Server; desarrollador web en Resoluzion360 (prácticas, marzo a mayo de 2025, en remoto) con WordPress, WooCommerce, HTML, CSS y JavaScript; cofundador de Helados Melmar (desde junio de 2023, La Rábita)." width="100%">
 
 <br>
 <br>
 
 <a name="proyecto"></a>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="imagenes/titulo-proyecto-oscuro.png">
-  <img src="imagenes/titulo-proyecto.png" alt="Proyecto destacado" height="54">
-</picture>
+<img src="imagenes/titulo-proyecto-oscuro.png#gh-dark-mode-only" alt="Proyecto destacado" height="54"><img src="imagenes/titulo-proyecto.png#gh-light-mode-only" alt="Proyecto destacado" height="54">
 
-<a href="https://heladosmelmar.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="imagenes/proyecto-oscuro.png"><img src="imagenes/proyecto.png" alt="Helados Melmar: web de mi heladería, con calendario de eventos con filtros, carta con novedades y alérgenos, estado abierto o cerrado en tiempo real y diseño adaptado a móvil. Hecha con Python y Reflex y publicada en Vercel." width="100%"></picture></a>
+<a href="https://heladosmelmar.vercel.app/"><img src="imagenes/proyecto-oscuro.png#gh-dark-mode-only" alt="Helados Melmar: web de mi heladería, con calendario de eventos con filtros, carta con novedades y alérgenos, estado abierto o cerrado en tiempo real y diseño adaptado a móvil. Hecha con Python y Reflex y publicada en Vercel." width="100%"><img src="imagenes/proyecto.png#gh-light-mode-only" alt="Helados Melmar: web de mi heladería, con calendario de eventos con filtros, carta con novedades y alérgenos, estado abierto o cerrado en tiempo real y diseño adaptado a móvil. Hecha con Python y Reflex y publicada en Vercel." width="100%"></a>
 
 <p align="center">
   <a href="https://heladosmelmar.vercel.app/"><img src="https://img.shields.io/badge/Visitar%20la%20web-3D5A3C?style=for-the-badge&logo=vercel&logoColor=F1ECDC" alt="Visitar la web" height="36"></a>
@@ -80,12 +68,9 @@ Volví a estudiar con 30 años, después de más de una década trabajando, y he
 <br>
 
 <a name="formacion"></a>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="imagenes/titulo-formacion-oscuro.png">
-  <img src="imagenes/titulo-formacion.png" alt="Formación" height="62">
-</picture>
+<img src="imagenes/titulo-formacion-oscuro.png#gh-dark-mode-only" alt="Formación" height="62"><img src="imagenes/titulo-formacion.png#gh-light-mode-only" alt="Formación" height="62">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="imagenes/formacion-oscuro.png"><img src="imagenes/formacion.png" alt="Formación: Sistemas Microinformáticos y Redes en el IES Gaviota (2023 a 2025), 10 y Matrícula de Honor; Desarrollo de Aplicaciones Web en el IES Abdera (desde 2025), 10 en primer curso" width="100%"></picture>
+<img src="imagenes/formacion-oscuro.png#gh-dark-mode-only" alt="Formación: Sistemas Microinformáticos y Redes en el IES Gaviota (2023 a 2025), 10 y Matrícula de Honor; Desarrollo de Aplicaciones Web en el IES Abdera (desde 2025), 10 en primer curso" width="100%"><img src="imagenes/formacion.png#gh-light-mode-only" alt="Formación: Sistemas Microinformáticos y Redes en el IES Gaviota (2023 a 2025), 10 y Matrícula de Honor; Desarrollo de Aplicaciones Web en el IES Abdera (desde 2025), 10 en primer curso" width="100%">
 
 <br>
 <br>
@@ -100,10 +85,7 @@ Volví a estudiar con 30 años, después de más de una década trabajando, y he
 <br>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="imagenes/titulo-contacto-oscuro.png">
-    <img src="imagenes/titulo-contacto.png" alt="Hablemos" height="80">
-  </picture>
+  <img src="imagenes/titulo-contacto-oscuro.png#gh-dark-mode-only" alt="Hablemos" height="80"><img src="imagenes/titulo-contacto.png#gh-light-mode-only" alt="Hablemos" height="80">
 </p>
 
 <p align="center">¿Tienes un puesto o un proyecto en el que pueda encajar?<br>Escríbeme y te respondo.</p>
