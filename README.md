@@ -79,7 +79,7 @@ Volví a estudiar con 30 años, después de más de una década trabajando, y he
 <a name="contacto"></a>
 
 <p align="center">
-  <img src="imagenes/mascota-telefono.png" alt="Carlos ilustrado hablando por teléfono" width="260">
+  <img src="imagenes/mascota-llamada.png" alt="Carlos ilustrado hablando por teléfono" width="260">
 </p>
 
 <br>
