@@ -1,7 +1,7 @@
 <picture><source media="(max-width: 767px)" srcset="imagenes/banner-inicio-movil.png"><img src="imagenes/banner-desarrollador.png" alt="Carlos Bayarri, desarrollador: Python, PHP, Reflex, FastAPI, SQL y WordPress, con base en sistemas, redes y soporte técnico" width="100%"></picture>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=700&size=40&duration=3200&pause=900&color=7BA36B&center=true&vCenter=true&width=640&height=70&lines=Hola%2C+soy+Carlos+Bayarri;Desarrollador+web+junior;Python%2C+PHP+y+SQL;De+sistemas+y+redes+al+desarrollo+web" alt="Hola, soy Carlos Bayarri. Desarrollador web junior. Python, PHP y SQL. De sistemas y redes al desarrollo web.">
+  <picture><source media="(max-width: 767px)" srcset="https://readme-typing-svg.demolab.com?font=Caveat&weight=700&size=26&duration=3200&pause=900&color=7BA36B&center=true&vCenter=true&width=360&height=50&lines=Hola%2C+soy+Carlos+Bayarri;Desarrollador+web+junior;Python%2C+PHP+y+SQL;De+sistemas+y+redes+al+desarrollo+web"><img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=700&size=40&duration=3200&pause=900&color=7BA36B&center=true&vCenter=true&width=640&height=70&lines=Hola%2C+soy+Carlos+Bayarri;Desarrollador+web+junior;Python%2C+PHP+y+SQL;De+sistemas+y+redes+al+desarrollo+web" alt="Hola, soy Carlos Bayarri. Desarrollador web junior. Python, PHP y SQL. De sistemas y redes al desarrollo web."></picture>
   <br>
   <img src="imagenes/avatar-animado.png" alt="Avatar ilustrado de Carlos mirando el texto" width="150">
 </p>
